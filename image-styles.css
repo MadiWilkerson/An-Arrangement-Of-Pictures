@@ -1,0 +1,96 @@
+#gym {
+    width:300px;
+    height:auto;
+    position: absolute;
+    top: 15px;
+    left: 765px;
+}
+
+#nurse {
+    width:400px;
+    height:auto;
+    position: absolute;
+    top: 15px;
+    right: 100px;
+}
+
+#yard {
+    width:334px;
+    height:auto;
+    position: absolute;
+    bottom: 15px;
+    left: 750px;
+}
+
+#cars {
+    width:425px;
+    height:auto;
+    position: absolute;
+    top: 290px;
+    left: 637px;
+}
+
+#flowers {
+    width:413px;
+    height:auto;
+    position: absolute;
+    top: 15px;
+    left: 351.8px;
+}
+
+#students {
+    width:273.5px;
+    height:auto;
+    position: absolute;
+    bottom: 15px;
+    left: 477px;
+}
+
+#reading {
+    width:332.8px;
+    height:auto;
+    position: absolute;
+    bottom: 235px;
+    left: 320px;
+}
+
+#unpack {
+    width:128.5px;
+    height:auto;
+    position: absolute;
+    bottom: 15px;
+    left: 24.3px;
+}
+
+#street {
+    width:324px;
+    height:auto;
+    position: absolute;
+    bottom: 15px;
+    left: 153px;
+}
+
+#bikes {
+    width:335px;
+    height:auto;
+    position: absolute;
+    top: 291px;
+    left: 24.3px;
+
+}
+
+#press {
+    width:363px;
+    height:auto;
+    position: absolute;
+    top: 15px;
+    left: 24.3px;
+}
+
+#trees {
+    width:400px;
+    height:auto;
+    position: absolute;
+    bottom: 15px;
+    right: 100px;
+}
